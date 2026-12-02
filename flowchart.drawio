@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Запись продуктов в файл" id="lab">
+    <mxGraphModel>
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0" parent="1" vertex="1" value="Начало" style="ellipse;whiteSpace=wrap;html=0;fontSize=14;fillColor=#edf5fb;strokeColor=#365574;">
+          <mxGeometry as="geometry" x="412" y="20" width="102" height="48" />
+        </mxCell>
+        <mxCell id="n1" parent="1" vertex="1" value="Ввести три продукта" style="shape=parallelogram;whiteSpace=wrap;html=0;fontSize=14;fillColor=#edf5fb;strokeColor=#365574;">
+          <mxGeometry as="geometry" x="284" y="109" width="359" height="48" />
+        </mxCell>
+        <mxCell id="n2" parent="1" vertex="1" value="Открыть products.txt" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;fillColor=#edf5fb;strokeColor=#365574;">
+          <mxGeometry as="geometry" x="366" y="199" width="195" height="48" />
+        </mxCell>
+        <mxCell id="n3" parent="1" vertex="1" value="Файл открыт" style="rhombus;whiteSpace=wrap;html=0;fontSize=14;fillColor=#edf5fb;strokeColor=#365574;">
+          <mxGeometry as="geometry" x="348" y="288" width="230" height="48" />
+        </mxCell>
+        <mxCell id="n4" parent="1" vertex="1" value="Для каждой записи" style="shape=hexagon;whiteSpace=wrap;html=0;fontSize=14;fillColor=#edf5fb;strokeColor=#365574;">
+          <mxGeometry as="geometry" x="170" y="391" width="267" height="48" />
+        </mxCell>
+        <mxCell id="n5" parent="1" vertex="1" value="Записать поля одной строкой" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;fillColor=#edf5fb;strokeColor=#365574;">
+          <mxGeometry as="geometry" x="20" y="527" width="273" height="48" />
+        </mxCell>
+        <mxCell id="n6" parent="1" vertex="1" value="Закрыть файл и проверить результат" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;fillColor=#edf5fb;strokeColor=#365574;">
+          <mxGeometry as="geometry" x="333" y="527" width="339" height="48" />
+        </mxCell>
+        <mxCell id="n7" parent="1" vertex="1" value="Конец" style="ellipse;whiteSpace=wrap;html=0;fontSize=14;fillColor=#edf5fb;strokeColor=#365574;">
+          <mxGeometry as="geometry" x="569" y="616" width="92" height="48" />
+        </mxCell>
+        <mxCell id="n8" parent="1" vertex="1" value="Сообщить об ошибке" style="shape=parallelogram;whiteSpace=wrap;html=0;fontSize=14;fillColor=#edf5fb;strokeColor=#365574;">
+          <mxGeometry as="geometry" x="522" y="459" width="363" height="48" />
+        </mxCell>
+        <mxCell id="e0" source="n0" target="n1" edge="1" parent="1" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" source="n1" target="n2" edge="1" parent="1" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" source="n2" target="n3" edge="1" parent="1" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" source="n3" target="n4" edge="1" parent="1" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" source="n4" target="n5" edge="1" parent="1" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" source="n6" target="n7" edge="1" parent="1" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" source="n3" target="n8" edge="1" parent="1" value="Нет" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" source="n8" target="n7" edge="1" parent="1" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="0" y="605" />
+              <mxPoint x="0" y="535" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" source="n5" target="n4" edge="1" parent="1" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="0" y="395" />
+              <mxPoint x="0" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" source="n4" target="n6" edge="1" parent="1" value="Конец цикла" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
